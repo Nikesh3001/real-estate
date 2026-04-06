@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests">
+  <title>Premium Estates | Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="login-page">
+    <div class="auth-card">
+      <h2 class="no-top-margin">Welcome Back</h2>
+      <p class="auth-subtitle">Sign in to access premium real-estate and luxury asset listings.</p>
+      <div class="security-note">
+        Demo security upgrades: stricter input validation, login throttling, temporary lockout after repeated failures, session timeout, and safer rendering.
+      </div>
+      <div id="login-error" class="status-line status-error" aria-live="polite"></div>
+      <input type="email" id="login-email" placeholder="Email address" autocomplete="email" maxlength="120">
+      <input type="password" id="login-pass" placeholder="Password" autocomplete="current-password" maxlength="64">
+      <button class="btn-primary" id="login-btn" type="button">Login</button>
+      <div id="login-status" class="status-line status-warn" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <div id="main-app">
+    <header>
+      <div class="header-shell">
+        <div>
+          <p class="eyebrow">Luxury Asset Command</p>
+          <h1>Premium Estates</h1>
+          <p>Luxury homes, waterfront yachts, curated executive vehicles, and lifestyle assets</p>
+        </div>
+        <div class="header-badge">
+          <span>Live Portfolio</span>
+          <strong id="portfolio-value">₹0</strong>
+        </div>
+      </div>
+    </header>
+
+    <div class="container">
+      <section class="dashboard-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Curated Dashboard</p>
+          <h2>Track luxury inventory by category, city, and value.</h2>
+          <p>The portfolio now groups villas, mansions, houses, yachts, Rolls-Royce, BMW, and bikes into dedicated showcase sections for faster browsing.</p>
+        </div>
+        <div class="hero-orbit">
+          <div class="orbit-card">
+            <span>Prime focus</span>
+            <strong id="hero-category">Villa Collection</strong>
+          </div>
+          <div class="orbit-card orbit-card-accent">
+            <span>Watchlist</span>
+            <strong id="hero-location">Mumbai • Goa • Delhi</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-grid" id="stats-grid"></section>
+
+      <div class="section">
+        <div class="toolbar">
+          <div>
+            <h2 class="section-heading">Search Listings</h2>
+            <div class="toolbar-info">Browse an expanded luxury catalog across villas, mansions, houses, yachts, Rolls-Royce, BMW, and superbikes.</div>
+          </div>
+          <button type="button" class="btn-ignore btn-logout" id="logout-btn">Logout</button>
+        </div>
+        <input type="text" id="search" placeholder="Search by city, type, category, or price...">
+      </div>
+
+      <section class="section featured-shell">
+        <div class="featured-head">
+          <div>
+            <p class="eyebrow">Featured View</p>
+            <h2 class="section-heading">Luxury spotlight</h2>
+          </div>
+          <p class="toolbar-info">Highest-value opportunities surfaced automatically from your current portfolio.</p>
+        </div>
+        <div class="featured-grid" id="featured-list"></div>
+      </section>
+
+      <div id="category-sections"></div>
+
+      <div class="section section-spaced">
+        <h2>List Your Property</h2>
+        <p>Add a new luxury listing with validated inputs and HTTPS-only image links.</p>
+        <div id="propertyMsg" class="msg" aria-live="polite"></div>
+        <div class="property-form-grid">
+          <input id="title" placeholder="Property Title (e.g. Palm Crest Villa)" maxlength="80">
+          <input id="price" placeholder="Price (e.g. 50 Lakhs or 1.2 Crore)" maxlength="40">
+          <input id="location" placeholder="City/Location (e.g. Mumbai)" maxlength="60">
+          <input id="category" placeholder="Category (e.g. Villa, Yacht, BMW)" maxlength="40">
+          <input id="details" placeholder="Details (e.g. 3 BHK, 2000 sqft)" maxlength="120">
+          <input id="image" placeholder="Image URL (https://...)" maxlength="500">
+        </div>
+        <button class="btn-primary btn-post" id="post-btn" type="button">Post Listing</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
